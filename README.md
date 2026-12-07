@@ -48,7 +48,7 @@ performance.
 ##  Key Insights
 
 - Total sales reached 5.94M, with total profit of 2.07M
-- Sales [performance varies across regions and product categories.
+- Sales performance varies across regions and product categories.
 - A few customers contribute significantly to total sales.
 - Sales show noticeable changes over different years.
   
